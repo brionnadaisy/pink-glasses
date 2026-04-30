@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Brionna Daisy Portfolio</title>
+  <style>
+    /* THEME VARIABLES */
+    :root {
+      --bg: #0a1d3c; /* deep blue background */
+      --card: #112f5c; /* darker blue card */
+      --text: #e0e6f2; /* light text */
+      --accent: #1e90ff; /* bright blue accent */
+    }
+
+    .dark {
+      --bg: #081530;
+      --card: #0c2340;
+      --text: #e0e6f2;
+      --accent: #1e90ff;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: var(--bg);
+      color: var(--text);
+      transition: 0.4s;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: var(--accent);
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav button {
+      padding: 10px 18px;
+      margin: 5px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      color: white;
+      background: #082b5a;
+    }
+
+    nav button:hover {
+      transform: scale(1.1);
+      background: var(--accent);
+    }
+
+    .page {
+      display: none;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .profile {
+      width: 220px;
+      border-radius: 15px;
+    }
+
+    .btn {
+      background: var(--accent);
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .option-btn {
+      display: block;
+      margin: 10px 0;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      background: #1e3d6c;
+      color: var(--text);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .option-btn:hover {
+      background: var(--accent);
+      color: white;
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      gap: 10px;
+      margin: 20px 0;
+    }
+
+    .cell {
+      width: 100px;
+      height: 100px;
+      background: var(--card);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .cell:hover {
+      transform: scale(1.05);
+      background: var(--accent);
+      color: white;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      background: #1e3d6c;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+    }
+
+    iframe {
+      width: 100%;
+      max-width: 560px;
+      height: 315px;
+      border-radius: 15px;
+    }
+
+    /* Reveur logo */
+    .reveur-logo {
+      width: 80px;
+      height: auto;
+      float: right;
+      margin-left: 15px;
+      border-radius: 10px;
+      border: 2px solid var(--accent);
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('about')">About</button>
+    <button onclick="showPage('fun')">Fun</button>
+    <button onclick="showPage('projects')">Projects</button>
+    <button onclick="showPage('quiz')">Quiz</button>
+    <button onclick="showPage('contact')">Contact</button>
+    <button onclick="toggleTheme()">🌙/☀️</button>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <div class="card">
+      <img src="https://i.postimg.cc/52PD6XmS/download.jpg"
+        alt="Reveur House Logo" class="reveur-logo">
+      <h1>NGAMIJE JURU Brionna Daisy</h1>
+      <img class="profile"
+        src="https://i.postimg.cc/nhTy4bSH/Screenshot-2026-03-31-12-44-21-PM.png">
+      <p>
+        Welcome to my portfolio! I am a curious student who enjoys learning about technology, science, and design.
+      </p>
+      <p>
+        My goal is to combine <strong>medicine, innovation, and programming</strong> to create tools that improve people's
+        lives.
+      </p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        My name is Brionna Daisy, and I am a student at Ntare Louisenlund School. I love learning new ideas and challenging
+        myself intellectually.
+      </p>
+      <p>
+        My main interests include technology, biology, and creativity. I enjoy studying how the human body works, how
+        computers process information, and how design can improve everyday life.
+      </p>
+      <h3>My Hobbies</h3>
+      <ul>
+        <li>💻 Coding small websites</li>
+        <li>🧠 Studying anatomy</li>
+        <li>🎧 Listening to music</li>
+        <li>📚 Reading educational topics</li>
+        <li>🏠 Interior design</li>
+        <li>🧩 Solving puzzles and quizzes</li>
+        <li>🎨 Drawing and creating art</li>
+      </ul>
+      <h3>My Dreams</h3>
+      <p>
+        I want to work in the <strong>medical field</strong> or <strong>technology sector</strong> and combine both to
+        build software that helps doctors, researchers, and students. I believe curiosity, discipline, and creativity are
+        the keys to innovation.
+      </p>
+    </div>
+  </section>
+
+  <!-- FUN -->
+  <section id="fun" class="page">
+    <div class="card">
+      <h2>Fun Zone 🎮</h2>
+      <h3>Play Tic Tac Toe</h3>
+      <div class="board" id="board"></div>
+    </div>
+    <div class="card">
+      <h2>Watch a Movie Clip 🎬</h2>
+      <iframe src="https://www.youtube.com/embed/TcMBFSGVi1c" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="page">
+    <div class="card">
+      <h2>My Projects</h2>
+      <h3>Portfolio Website</h3>
+      <p>This website itself is one of my projects where I practiced HTML, CSS, and JavaScript.</p>
+      <h3>Quiz Game</h3>
+      <p>I created an interactive quiz system where players answer questions and earn points.</p>
+      <h3>Future Projects</h3>
+      <ul>
+        <li>Study planner website</li>
+        <li>Educational anatomy app</li>
+        <li>Interactive science quizzes</li>
+        <li>Student productivity dashboard</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="page">
+    <div class="card">
+      <h2>Knowledge Quiz</h2>
+      <h3>Score: <span id="quiz-score">0</span></h3>
+      <h3 id="question-text"></h3>
+      <div id="options-container"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page">
+    <div class="card">
+      <h2>Contact Me</h2>
+      <p>If you would like to collaborate, ask a question, or simply say hello, feel free to send a message!</p>
+      <form id="contactForm">
+        <label>Your Name</label>
+        <input type="text" id="name" required>
+        <label>Your Email</label>
+        <input type="email" id="email" required>
+        <label>Your Message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+      <p id="form-status"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Brionna's Portfolio</p>
+  </footer>
+
+  <script>
+    function showPage(page) {
+      document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+      document.getElementById(page).classList.add("active");
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+    }
+
+    /* QUIZ */
+    const questions = [
+      { question: "How old are you?", options: ["23", "13", "45", "12"], correct: 1 },
+      { question: "What are my passions?", options: ["Food", "Anime", "Reading", "Ocean", "Pingpong"], correct: [2, 3] },
+      { question: "What is my favorite food?", options: ["Tomato salad", "French fries", "Apple", "Orange"], correct: 1 },
+      { question: "Power house of cell?", options: ["Mitochondria", "Nucleus", "Vacuole", "Plasmodesmata"], correct: 0 },
+      { question: "Which one is a sea creature?", options: ["Dragon", "Hippo", "Unicorn", "Octopus"], correct: 3 },
+      { question: "Word meaning relaxed and unconcerned?", options: ["Sad", "Depressed", "Nonchalant", "Angry"], correct: 2 }
+    ];
+    let currentQuestion = 0;
+    let score = 0;
+    function displayQuestion() {
+      const q = questions[currentQuestion];
+      document.getElementById("question-text").textContent = q.question;
+      const container = document.getElementById("options-container");
+      container.innerHTML = "";
+      q.options.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.textContent = opt;
+        btn.className = "option-btn";
+        btn.onclick = () => checkAnswer(i);
+        container.appendChild(btn);
+      });
+    }
+    function checkAnswer(i) {
+      const q = questions[currentQuestion];
+      const correct = Array.isArray(q.correct) ? q.correct.includes(i) : q.correct === i;
+      if (correct) { score += 200; alert("Correct! +200 points"); } else { score -= 100; alert("Incorrect! -100 points"); }
+      document.getElementById("quiz-score").textContent = score;
+      currentQuestion++;
+      if (currentQuestion < questions.length) { displayQuestion(); } else { alert("Quiz finished! Score: " + score); currentQuestion = 0; score = 0; displayQuestion(); }
+    }
+    displayQuestion();
+
+    /* TIC TAC TOE */
+    const board = document.getElementById("board");
+    let current = "X";
+    let cells = [];
+    for (let i = 0; i < 9; i++) {
+      const cell = document.createElement("div");
+      cell.className = "cell";
+      cell.onclick = () => {
+        if (cell.textContent === "") { cell.textContent = current; current = current === "X" ? "O" : "X"; }
+      };
+      board.appendChild(cell);
+      cells.push(cell);
+    }
+
+    /* CONTACT FORM */
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const message = document.getElementById("message").value;
+      const status = document.getElementById("form-status");
+      fetch("https://formspree.io/f/mqapqvkp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, message })
+      }).then(response => {
+        if (response.ok) {
+          status.innerHTML = "✅ Message sent successfully! Brionna will reply soon.";
+          document.getElementById("contactForm").reset();
+        } else { status.innerHTML = "❌ Something went wrong. Please try again."; }
+      });
+    });
+  </script>
+</body>
+
+</html>c
